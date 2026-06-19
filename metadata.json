@@ -1,0 +1,6 @@
+{
+  "name": "Despacho Regional",
+  "description": "Sistema de gestión de agenda, trámite documental, filtro técnico-legal y seguimiento político para despachos de alta dirección (Gobierno Regional).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
